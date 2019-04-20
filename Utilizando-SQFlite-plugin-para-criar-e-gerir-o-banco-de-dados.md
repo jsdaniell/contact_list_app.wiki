@@ -50,6 +50,8 @@ As duas linhas de comando acima estarão referenciando a mesma classe, o mesmo b
 
 Na primeira linha um contrutor privado é criado, então uma váriavel chamada ```_instance``` do tipo da classe ```ContactHelper``` recebe o construtor privado, e então um ```factory``` da classe ContactHelper executa o bloco de código no qual chama ```_instance``` que representa o mesmo conteúdo da classe antes instanciada a primeira vez, por isso sempre é referenciada a mesma instância do objeto.
 
+[Outras formas de implementar o padrão singleton](https://stackoverflow.com/questions/54057958/comparing-ways-to-create-singletons-in-dart).
+
 
 
 
