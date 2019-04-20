@@ -37,5 +37,14 @@ static final ContactHelper _instance = ContactHelper.internal();
 ContactHelper.internal();
 ```
 
-Aqui temos algo mais interessante, se você já leu algum livro sobre _Design Patterns_ deve ter visto algo sobre o **Singleton Pattern**, caso nunca tenha ouvido falar, irei tentar explicar de uma forma simples!
+Aqui temos algo mais interessante, se você já leu algum livro sobre _Design Patterns_ deve ter visto algo sobre o **Singleton Pattern**, onde implementa um padrão bastante conhecido, onde só haverá uma única instância da classe, mesmo se você tentar isso:
+
+```dart
+db_one = new ContactHelper();
+db_two = new Contact Helper();
+```
+
+As duas linhas de comando acima estarão referenciando a mesma classe, o mesmo banco de dados existirá, e nenhuma outra instância será criada.
+
+
 
