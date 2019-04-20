@@ -1,0 +1,1 @@
+Algumas observações sobre o código da aplicação.
