@@ -30,12 +30,14 @@ Aqui é onde começa a primeira definição sobre as colunas que vão compor o b
 ### Utilizando o Sigleton Pattern
 
 ```dart
+ContactHelper.internal();
+
 static final ContactHelper _instance = ContactHelper.internal();
 
-  factory ContactHelper() => _instance;
-
-ContactHelper.internal();
+factory ContactHelper() => _instance;
 ```
+
+_Para um melhor entendimento, mudei a ordem das linhas quanto ao arquivo original._
 
 Aqui temos algo mais interessante, se você já leu algum livro sobre _Design Patterns_ deve ter visto algo sobre o **Singleton Pattern**, onde implementa um padrão bastante conhecido, onde só haverá uma única instância da classe, mesmo se você tentar isso:
 
@@ -45,6 +47,10 @@ db_two = new Contact Helper();
 ```
 
 As duas linhas de comando acima estarão referenciando a mesma classe, o mesmo banco de dados existirá, e nenhuma outra instância será criada.
+
+Na primeira linha um contrutor privado é criado, então uma váriavel chamada ```_instance``` do tipo da classe ```ContactHelper``` recebe o construtor privado, e então um ```factory``` da classe ContactHelper executa o bloco de código no qual chama ```_instance``` que representa o mesmo conteúdo da classe antes instanciada a primeira vez, por isso sempre é referenciada a mesma instância do objeto.
+
+
 
 
 
